@@ -10,7 +10,7 @@
 
 | 备用网址 | 说明 |
 | --- | --- |
-| [https://github.com/Alvin9999-max/fanqiang/wiki/YouTube镜像](https://github.com/Alvin9999-max/fanqiang/wiki/YouTube镜像) | GitHub 网站，建议保存 |
+| [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像) | GitLab 网站，建议保存 |
 | [https://alvin9999.com/YouTube镜像](https://alvin9999.com/YouTube镜像) | Free Air 官网，独立站点，长久地址，建议保存；如果被墙请翻墙打开 |
 
 ***
